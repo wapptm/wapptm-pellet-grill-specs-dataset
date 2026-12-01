@@ -17,7 +17,7 @@ While this repository hosts a lightweight sample dataset (`data/sample-pellet-gr
 
 * **271+ Indexed Pellet Grill Models:** Standardized technical specs across major brands including Traeger, Pit Boss, Camp Chef, recteq, Weber, Z Grills, Green Mountain Grills, Yoder, and Lone Star Grillz.
 * **Side-by-Side Specification Matrix:** Compare primary vs. secondary cooking area (sq. in.), hopper capacity (lbs), temperature range (°F), PID controller types, auger construction, and warranty terms.
-* **Manufacturer Owner's Manuals Archive:** Direct access to downloadable PDF manuals and assembly guides hosted at [manuals.grillingyard.com](https://manuals.grillingyard.com) for troubleshooting, part replacement, and maintenance.
+* **Manufacturer Owner's Manuals Archive:** Direct access to downloadable PDF manuals and assembly guides hosted at [manuals.grillingyard.com](https://grillingyard.com) for troubleshooting, part replacement, and maintenance.
 
 ---
 
